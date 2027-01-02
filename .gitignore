@@ -1,0 +1,45 @@
+# Build outputs (.NET)
+bin/
+obj/
+out/
+artifacts/
+
+# User-specific files & IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# NuGet packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+
+# Test results & coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Logs & temp files
+*.log
+*.tmp
+*.swp
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
